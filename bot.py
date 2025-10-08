@@ -55,7 +55,7 @@ def message_handler(update: Update, context: CallbackContext):
 
     # ----------- START BUTTON -----------
     if text in ["🚀 Start", "Start"]:
-        image_url = "https://via.placeholder.com/400x200.png?text=Welcome+User"
+        image_url = "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQmr8wCedCbEN-vEZXu0vs-DKXs7gPpqEE_toGanEMILg&s=10"
         link = f"https://black-brimstone.2host.top/site.php?tg_id={user.id}&username={user.username}&first_name={user.first_name}"
         keyboard = InlineKeyboardMarkup([[InlineKeyboardButton("🌐 Open Site", url=link)]])
         context.bot.send_photo(chat_id, image_url, caption="Click below to open the site:", reply_markup=keyboard)
